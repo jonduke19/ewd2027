@@ -1,5 +1,5 @@
 # ewd2027
-EEWD 2027
+EWD 2027
 A modern remake of Extreme Warfare Deluxe, the 2001 DOS wrestling booking sim
 Back in 2001, Adam Ryland released Extreme Warfare Deluxe (EWD): a small DOS game where you ran a wrestling promotion. No graphics, no moves on screen, just menus, numbers and your imagination. You signed wrestlers, booked the card, put on shows, read the match reports and tried to beat the competition in the ratings war. It was simple, addictive, and for a lot of us it was the start of a long love affair with wrestling sims.
 
